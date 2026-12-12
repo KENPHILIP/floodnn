@@ -1,0 +1,13 @@
+numpy
+pandas
+scikit-learn
+statsmodels
+matplotlib
+# data acquisition (needs credentials / network):
+earthaccess
+xarray
+h5netcdf
+rasterio
+requests
+# optional PyTorch implementation:
+torch
